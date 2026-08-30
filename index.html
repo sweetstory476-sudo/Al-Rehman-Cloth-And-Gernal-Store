@@ -1,0 +1,2053 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الرحمٰن کلاتھ اینڈ جنرل اسٹور | بہاولپور - آن لائن شاپنگ</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  
+  <!-- Google Urdu & Arabic Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gulzar&family=Noto+Nastaliq+Urdu:wght@400;600;700;800&family=Noto+Sans+Arabic:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- SweetAlert2 for polished Urdu Alerts -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#f0fdf4',
+              100: '#dcfce7',
+              200: '#bbf7d0',
+              500: '#10b981',
+              600: '#059669',
+              700: '#047857',
+              800: '#065f46',
+              900: '#064e3b',
+              950: '#022c22'
+            },
+            gold: {
+              400: '#fbbf24',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309'
+            }
+          },
+          fontFamily: {
+            arabic: ['"Noto Sans Arabic"', 'sans-serif'],
+            nastaliq: ['"Noto Nastaliq Urdu"', 'serif'],
+            gulzar: ['"Gulzar"', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      font-family: 'Noto Sans Arabic', sans-serif;
+      background-color: #f8fafc;
+      overflow-x: hidden;
+    }
+    .font-nastaliq {
+      font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif;
+      line-height: 2.2;
+    }
+    .font-title {
+      font-family: 'Gulzar', 'Noto Sans Arabic', serif;
+    }
+    
+    /* Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #059669;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #047857;
+    }
+
+    /* Pulsing Animation */
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 16px rgba(16, 185, 129, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+    .pulse-glow {
+      animation: pulse-ring 2s infinite;
+    }
+
+    /* Modal Backdrop Blur */
+    .modal-active {
+      display: flex !important;
+      opacity: 1 !important;
+      visibility: visible !important;
+    }
+    
+    .toast-container {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 99999;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .custom-toast {
+      animation: slideInRight 0.3s ease forwards;
+    }
+    @keyframes slideInRight {
+      from { transform: translateX(100%); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-brand-600 selection:text-white min-h-screen flex flex-col justify-between">
+
+  <!-- Toast Container -->
+  <div id="toastContainer" class="toast-container"></div>
+
+  <!-- Top Announcement Bar -->
+  <div class="bg-gradient-to-r from-brand-950 via-brand-900 to-brand-800 text-amber-300 py-2.5 px-4 text-xs sm:text-sm border-b border-amber-500/30">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+      <div class="flex items-center gap-2 text-center sm:text-right">
+        <span class="bg-amber-400 text-slate-900 font-bold px-2 py-0.5 rounded-full text-[11px] shadow-sm animate-pulse">خوشخبری</span>
+        <span>بہاولپور شہر میں مفت ہوم ڈلیوری اور فوری کیش آن ڈلیوری کی سہولت دستیاب ہے!</span>
+      </div>
+      <div class="flex items-center gap-4 text-xs font-semibold">
+        <span class="flex items-center gap-1.5 text-slate-200">
+          <i class="fa-solid fa-location-dot text-amber-400"></i> بہاولپور، نیو اسلامی کالونی
+        </span>
+        <span class="text-slate-500 hidden sm:inline">|</span>
+        <a href="https://wa.me/923097701400" target="_blank" class="flex items-center gap-1.5 text-emerald-300 hover:text-white transition">
+          <i class="fa-brands fa-whatsapp text-sm text-emerald-400"></i> 0309 7701400
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3">
+      <div class="flex items-center justify-between gap-3 md:gap-6">
+        
+        <!-- Logo & Title -->
+        <a href="#home" class="flex items-center gap-3 group shrink-0">
+          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-tr from-brand-900 via-brand-700 to-emerald-500 p-0.5 shadow-md group-hover:scale-105 transition-transform">
+            <div class="w-full h-full bg-slate-900 rounded-[14px] flex flex-col items-center justify-center p-1 text-center relative overflow-hidden">
+              <i class="fa-solid fa-gem text-amber-400 text-lg mb-0.5"></i>
+              <span class="text-[10px] font-bold text-emerald-300 font-nastaliq -mt-1">الرحمٰن</span>
+            </div>
+          </div>
+          <div>
+            <h1 class="text-xl sm:text-2xl font-black text-brand-900 font-title tracking-tight flex items-center gap-2">
+              الرحمٰن <span class="text-gold-600 text-sm sm:text-base font-arabic font-bold">کلاتھ اینڈ جنرل اسٹور</span>
+            </h1>
+            <p class="text-[11px] sm:text-xs text-slate-500 font-medium font-nastaliq">آپ کی ہر ضرورت، ایک ہی جگہ | بہاولپور</p>
+          </div>
+        </a>
+
+        <!-- Desktop Search Input -->
+        <div class="hidden md:flex flex-1 max-w-md mx-2">
+          <div class="relative w-full">
+            <input type="text" id="searchInput" oninput="handleSearch(this.value)" placeholder="کپڑے، جیولری، میک اپ، بیگز، روزمرہ اشیاء تلاش کریں..." 
+              class="w-full pl-10 pr-4 py-2.5 rounded-full border-2 border-slate-200 bg-slate-50 text-sm focus:outline-none focus:border-brand-600 focus:bg-white transition shadow-inner">
+            <button class="absolute left-3.5 top-3 text-slate-400 hover:text-brand-600">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- User Buttons: Auth, Wishlist, Cart -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          
+          <!-- User Profile / Login Button -->
+          <button onclick="openAuthModal()" id="userAuthBtn" class="flex items-center gap-2 px-3 py-2 sm:px-4 sm:py-2 rounded-xl bg-brand-50 border border-brand-200 hover:bg-brand-100 text-brand-800 text-xs sm:text-sm font-bold transition">
+            <i class="fa-regular fa-user text-brand-600"></i>
+            <span id="userBtnText">لاگ ان / اکاؤنٹ</span>
+          </button>
+
+          <!-- Wishlist Button -->
+          <button onclick="openWishlistModal()" class="relative p-2.5 text-slate-600 hover:text-rose-600 bg-slate-100 hover:bg-rose-50 rounded-xl transition">
+            <i class="fa-regular fa-heart text-lg"></i>
+            <span id="wishlistBadge" class="absolute -top-1 -left-1 bg-rose-500 text-white text-[10px] w-5 h-5 rounded-full flex items-center justify-center font-bold">0</span>
+          </button>
+
+          <!-- Cart Button -->
+          <button onclick="toggleCartDrawer(true)" class="relative flex items-center gap-2 px-3.5 py-2 sm:px-4 sm:py-2 bg-gradient-to-r from-brand-700 to-brand-600 hover:from-brand-800 hover:to-brand-700 text-white rounded-xl shadow-md transition transform active:scale-95">
+            <i class="fa-solid fa-bag-shopping text-base sm:text-lg"></i>
+            <div class="flex flex-col text-right leading-none hidden sm:flex">
+              <span class="text-[10px] text-emerald-200">میرا تھیلا</span>
+              <span id="cartTotalPriceNav" class="text-xs font-black">0 روپے</span>
+            </div>
+            <span id="cartBadge" class="bg-amber-400 text-slate-900 text-xs font-black px-1.5 py-0.5 rounded-full ml-1">0</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Mobile Search Input Bar -->
+      <div class="mt-3 md:hidden">
+        <div class="relative w-full">
+          <input type="text" oninput="handleSearch(this.value)" placeholder="کپڑے، جیولری، بیوٹی اور جنرل آئٹمز تلاش کریں..." 
+            class="w-full pl-10 pr-4 py-2 rounded-full border border-slate-300 bg-slate-50 text-xs focus:outline-none focus:border-brand-600 focus:bg-white shadow-inner">
+          <button class="absolute left-3.5 top-2.5 text-slate-400">
+            <i class="fa-solid fa-magnifying-glass text-xs"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Quick Links Navigation -->
+    <div class="bg-slate-50 border-t border-slate-200 px-4 py-2 overflow-x-auto whitespace-nowrap">
+      <div class="max-w-7xl mx-auto flex items-center gap-2 text-xs font-bold text-slate-700">
+        <button onclick="filterByCategory('all')" class="category-pill active px-3.5 py-1.5 rounded-full bg-brand-700 text-white transition shadow-sm" data-cat="all">
+          <i class="fa-solid fa-border-all ml-1"></i> تمام ورائٹی
+        </button>
+        <button onclick="filterByCategory('ladies')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="ladies">
+          <i class="fa-solid fa-person-dress ml-1 text-pink-500"></i> خواتین کے کپڑے
+        </button>
+        <button onclick="filterByCategory('gents')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="gents">
+          <i class="fa-solid fa-shirt ml-1 text-blue-500"></i> مردانہ ورائٹی
+        </button>
+        <button onclick="filterByCategory('kids')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="kids">
+          <i class="fa-solid fa-child ml-1 text-amber-500"></i> بچوں کے کپڑے
+        </button>
+        <button onclick="filterByCategory('jewelry')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="jewelry">
+          <i class="fa-solid fa-ring ml-1 text-yellow-500"></i> کسٹم جیولری و ایکسیسریز
+        </button>
+        <button onclick="filterByCategory('bags')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="bags">
+          <i class="fa-solid fa-bag-shopping ml-1 text-purple-500"></i> بیگز اور پرس
+        </button>
+        <button onclick="filterByCategory('beauty')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="beauty">
+          <i class="fa-solid fa-wand-magic-sparkles ml-1 text-rose-500"></i> بیوٹی و کاسمیٹکس
+        </button>
+        <button onclick="filterByCategory('general')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="general">
+          <i class="fa-solid fa-store ml-1 text-emerald-600"></i> جنرل اسٹور و گھریلو سامان
+        </button>
+        <button onclick="filterByCategory('gifts')" class="category-pill px-3.5 py-1.5 rounded-full bg-white border border-slate-200 hover:bg-brand-50 hover:border-brand-300 transition" data-cat="gifts">
+          <i class="fa-solid fa-gift ml-1 text-red-500"></i> گفٹس و کھلونے
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="home" class="flex-grow">
+    
+    <!-- Hero Banner Section -->
+    <section class="relative bg-gradient-to-b from-brand-900 via-brand-800 to-slate-900 text-white overflow-hidden py-12 md:py-16">
+      <!-- Decorative Background Ornaments -->
+      <div class="absolute inset-0 opacity-10 bg-[radial-gradient(#fbbf24_1px,transparent_1px)] [background-size:16px_16px]"></div>
+      <div class="absolute -left-20 -bottom-20 w-80 h-80 bg-brand-500/20 rounded-full blur-3xl"></div>
+      <div class="absolute -right-20 -top-20 w-80 h-80 bg-amber-500/20 rounded-full blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          
+          <div class="lg:col-span-7 space-y-5 text-center lg:text-right">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-400/20 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-semibold">
+              <i class="fa-solid fa-star text-amber-400"></i> بہاولپور کا سب سے بااعتماد اور سستا فیملی اسٹور
+            </div>
+
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black font-title leading-tight text-white">
+              الرحمٰن کلاتھ اینڈ <br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-200 to-emerald-300">
+                جنرل اسٹور بہاولپور
+              </span>
+            </h1>
+
+            <p class="text-lg sm:text-2xl font-nastaliq text-emerald-100 font-bold max-w-2xl leading-relaxed">
+              "آپ کی ہر ضرورت، ایک ہی جگہ"
+            </p>
+
+            <p class="text-sm sm:text-base text-slate-300 max-w-xl font-normal leading-relaxed">
+              خواتین، مردوں اور بچوں کے فینسی و کیژول ملبوسات، جدید کسٹم جیولری، ہینڈ بیگز، پرفیومز، کاسمیٹکس اور روزمرہ گروسری و جنرل آئٹمز کی وسیع ورائٹی، انتہائی مناسب ریٹس پر!
+            </p>
+
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+              <a href="#productsSection" class="px-6 py-3 rounded-xl bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-slate-950 font-extrabold text-sm sm:text-base shadow-lg shadow-amber-500/30 transition transform hover:-translate-y-0.5 flex items-center gap-2">
+                <i class="fa-solid fa-cart-shopping"></i> ابھی خریداری کریں
+              </a>
+              <a href="https://wa.me/923097701400?text=السلام علیکم! مجھے الرحمٰن اسٹور سے خریداری کے بارے میں معلومات چاہیے." target="_blank" class="px-6 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base shadow-lg shadow-emerald-700/30 transition flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i> واٹس ایپ پر آرڈر دیں
+              </a>
+              <button onclick="openStoreInfoModal()" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 text-sm font-semibold transition flex items-center gap-2">
+                <i class="fa-solid fa-location-dot text-amber-400"></i> دکان کی لوکیشن
+              </button>
+            </div>
+
+            <!-- Features Mini Row -->
+            <div class="grid grid-cols-3 gap-2 sm:gap-4 pt-4 border-t border-white/10 max-w-lg mx-auto lg:mx-0 text-center">
+              <div class="p-2 rounded-lg bg-white/5 border border-white/5">
+                <i class="fa-solid fa-truck-fast text-amber-400 text-lg mb-1"></i>
+                <div class="text-[11px] sm:text-xs font-bold text-white">فوری ڈلیوری</div>
+                <div class="text-[10px] text-slate-400">بہاولپور اور پاکستان بھر</div>
+              </div>
+              <div class="p-2 rounded-lg bg-white/5 border border-white/5">
+                <i class="fa-solid fa-shield-halved text-emerald-400 text-lg mb-1"></i>
+                <div class="text-[11px] sm:text-xs font-bold text-white">100% اصل کوالٹی</div>
+                <div class="text-[10px] text-slate-400">تسلی بخش معیار</div>
+              </div>
+              <div class="p-2 rounded-lg bg-white/5 border border-white/5">
+                <i class="fa-solid fa-handshake text-yellow-400 text-lg mb-1"></i>
+                <div class="text-[11px] sm:text-xs font-bold text-white">کیش آن ڈلیوری</div>
+                <div class="text-[10px] text-slate-400">مال دیکھ کر پیسے دیں</div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Hero Promo Cards Display -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative mx-auto max-w-sm rounded-3xl bg-gradient-to-b from-white/10 to-white/5 p-4 border border-white/20 backdrop-blur-md shadow-2xl">
+              <div class="relative h-72 sm:h-80 rounded-2xl overflow-hidden bg-slate-800">
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80" alt="الرحمٰن کلاتھ اینڈ جنرل اسٹور ورائٹی" class="w-full h-full object-cover">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-900/30 to-transparent flex flex-col justify-end p-4 text-right">
+                  <span class="bg-amber-500 text-slate-950 text-xs font-bold px-2 py-0.5 rounded-full w-max mb-1">سیل ڈسکاؤنٹ 25%</span>
+                  <h3 class="text-lg font-bold text-white font-title">عید و شادی بیاہ کلیکشن 2025</h3>
+                  <p class="text-xs text-slate-300">خواتین اور مردانہ فینسی سوٹس، زیورات اور تحائف کا بہترین انتخاب۔</p>
+                </div>
+              </div>
+
+              <!-- Floating badge -->
+              <div class="absolute -bottom-4 -left-3 bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 p-3 rounded-2xl shadow-xl flex items-center gap-3 border border-amber-300">
+                <div class="w-10 h-10 rounded-xl bg-slate-950 text-amber-400 flex items-center justify-center font-bold text-lg">
+                  <i class="fa-solid fa-award"></i>
+                </div>
+                <div>
+                  <div class="text-xs font-bold">نیو اسلامی کالونی</div>
+                  <div class="text-[11px] font-semibold text-slate-900">بہاولپور، پنجاب</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Highlights Grid -->
+    <section class="py-10 bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-xl mx-auto mb-8">
+          <span class="text-xs font-extrabold text-brand-700 bg-brand-50 px-3 py-1 rounded-full border border-brand-200">خریداری کے شعبہ جات</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 font-title mt-2">تمام کیٹیگریز دریافت کریں</h2>
+          <p class="text-xs sm:text-sm text-slate-500 font-medium">اپنی من پسند کیٹیگری پر کلک کریں اور آسانی سے آرڈر کریں</p>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-3 sm:gap-4">
+          
+          <!-- Cat 1 -->
+          <div onclick="filterByCategory('ladies')" class="group cursor-pointer bg-slate-50 hover:bg-pink-50 p-3 rounded-2xl border border-slate-200 hover:border-pink-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-pink-100 group-hover:bg-pink-200 flex items-center justify-center text-pink-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-person-dress"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-pink-700">خواتین ملبوسات</h3>
+            <span class="text-[10px] text-slate-400">لان، فینسی، شفون</span>
+          </div>
+
+          <!-- Cat 2 -->
+          <div onclick="filterByCategory('gents')" class="group cursor-pointer bg-slate-50 hover:bg-blue-50 p-3 rounded-2xl border border-slate-200 hover:border-blue-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-blue-100 group-hover:bg-blue-200 flex items-center justify-center text-blue-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-shirt"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-blue-700">مردانہ ورائٹی</h3>
+            <span class="text-[10px] text-slate-400">کڑاہی، واش اینڈ ویئر</span>
+          </div>
+
+          <!-- Cat 3 -->
+          <div onclick="filterByCategory('kids')" class="group cursor-pointer bg-slate-50 hover:bg-amber-50 p-3 rounded-2xl border border-slate-200 hover:border-amber-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-amber-100 group-hover:bg-amber-200 flex items-center justify-center text-amber-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-child-reaching"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-amber-700">بچوں کے کپڑے</h3>
+            <span class="text-[10px] text-slate-400">بابا اور بیبی سوٹ</span>
+          </div>
+
+          <!-- Cat 4 -->
+          <div onclick="filterByCategory('jewelry')" class="group cursor-pointer bg-slate-50 hover:bg-yellow-50 p-3 rounded-2xl border border-slate-200 hover:border-yellow-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-yellow-100 group-hover:bg-yellow-200 flex items-center justify-center text-yellow-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-gem"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-yellow-700">کسٹم جیولری</h3>
+            <span class="text-[10px] text-slate-400">ہار، بالیاں، انگوٹھیاں</span>
+          </div>
+
+          <!-- Cat 5 -->
+          <div onclick="filterByCategory('bags')" class="group cursor-pointer bg-slate-50 hover:bg-purple-50 p-3 rounded-2xl border border-slate-200 hover:border-purple-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-purple-100 group-hover:bg-purple-200 flex items-center justify-center text-purple-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-bag-shopping"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-purple-700">بیگز و پرس</h3>
+            <span class="text-[10px] text-slate-400">کلچ، لیڈیز بیگز</span>
+          </div>
+
+          <!-- Cat 6 -->
+          <div onclick="filterByCategory('beauty')" class="group cursor-pointer bg-slate-50 hover:bg-rose-50 p-3 rounded-2xl border border-slate-200 hover:border-rose-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-rose-100 group-hover:bg-rose-200 flex items-center justify-center text-rose-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-rose-700">بیوٹی و میک اپ</h3>
+            <span class="text-[10px] text-slate-400">لپ اسٹک، کریم، پرفیوم</span>
+          </div>
+
+          <!-- Cat 7 -->
+          <div onclick="filterByCategory('general')" class="group cursor-pointer bg-slate-50 hover:bg-emerald-50 p-3 rounded-2xl border border-slate-200 hover:border-emerald-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-emerald-100 group-hover:bg-emerald-200 flex items-center justify-center text-emerald-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-basket-shopping"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-emerald-700">جنرل اسٹور</h3>
+            <span class="text-[10px] text-slate-400">گھریلو اشیاء و گروسری</span>
+          </div>
+
+          <!-- Cat 8 -->
+          <div onclick="filterByCategory('gifts')" class="group cursor-pointer bg-slate-50 hover:bg-red-50 p-3 rounded-2xl border border-slate-200 hover:border-red-300 transition text-center flex flex-col items-center">
+            <div class="w-14 h-14 rounded-full bg-red-100 group-hover:bg-red-200 flex items-center justify-center text-red-600 text-xl mb-2 transition transform group-hover:scale-110 shadow-sm">
+              <i class="fa-solid fa-gift"></i>
+            </div>
+            <h3 class="text-xs sm:text-sm font-bold text-slate-800 group-hover:text-red-700">گفٹ و کھلونے</h3>
+            <span class="text-[10px] text-slate-400">تحائف اور کھیل سامان</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Products Showcase Section -->
+    <section id="productsSection" class="py-12 px-4 sm:px-6 max-w-7xl mx-auto">
+      
+      <!-- Section Header & Filter Controls -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 pb-4 border-b border-slate-200">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="h-6 w-2 rounded-full bg-brand-600 inline-block"></span>
+            <h2 id="currentCategoryTitle" class="text-2xl sm:text-3xl font-black text-slate-900 font-title">
+              تمام دستیاب مصنوعات
+            </h2>
+          </div>
+          <p id="productCountInfo" class="text-xs sm:text-sm text-slate-500 mt-1 font-medium">الرحمٰن اسٹور کی اعلیٰ ترین اور معیاری ورائٹی</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <!-- Sort Dropdown -->
+          <div class="flex items-center gap-2">
+            <label class="text-xs font-bold text-slate-600 shrink-0">ترتیب:</label>
+            <select id="sortSelect" onchange="handleSort(this.value)" class="text-xs bg-white border border-slate-300 rounded-xl px-3 py-2 font-medium focus:outline-none focus:border-brand-600">
+              <option value="featured">نمایاں مصنوعات</option>
+              <option value="price-low">قیمت: کم سے زیادہ</option>
+              <option value="price-high">قیمت: زیادہ سے کم</option>
+              <option value="discount">سب سے زیادہ ڈسکاؤنٹ</option>
+            </select>
+          </div>
+
+          <!-- Add Product Button (Storekeeper / Admin) -->
+          <button onclick="openAddProductModal()" class="px-3.5 py-2 bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-xs rounded-xl shadow transition flex items-center gap-1.5">
+            <i class="fa-solid fa-circle-plus text-sm"></i> نئی پراڈکٹ شامل کریں
+          </button>
+        </div>
+      </div>
+
+      <!-- Products Grid -->
+      <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-5 sm:gap-6">
+        <!-- Injected via JavaScript -->
+      </div>
+
+      <!-- No Products Found State -->
+      <div id="noProductsFound" class="hidden text-center py-16 px-4">
+        <div class="w-20 h-20 bg-slate-100 rounded-full flex items-center justify-center mx-auto text-slate-400 text-3xl mb-4">
+          <i class="fa-solid fa-box-open"></i>
+        </div>
+        <h3 class="text-lg font-bold text-slate-800 font-title">کوئی پراڈکٹ نہیں ملی!</h3>
+        <p class="text-xs text-slate-500 mt-1 max-w-sm mx-auto">براہ کرم کوئی دوسرا لفظ تلاش کریں یا کیٹیگری فلٹر تبدیل کریں۔</p>
+        <button onclick="filterByCategory('all')" class="mt-4 px-4 py-2 bg-brand-700 text-white text-xs font-bold rounded-xl hover:bg-brand-800 transition">
+          تمام مصنوعات دیکھیں
+        </button>
+      </div>
+
+    </section>
+
+    <!-- Why Choose Al-Rehman Store Bahawalpur -->
+    <section class="bg-gradient-to-br from-brand-50 via-white to-amber-50/40 py-12 border-t border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="text-xs font-bold text-brand-800 bg-brand-100 px-3 py-1 rounded-full">ہمارے اصول اور خصوصیات</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 font-title mt-2">الرحمٰن اسٹور کیوں منتخب کریں؟</h2>
+          <p class="text-xs sm:text-sm text-slate-600 font-nastaliq">ہم اپنے کسٹمرز کو سستے ریٹس اور بہترین معیار کی گارنٹی دیتے ہیں</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition text-right">
+            <div class="w-12 h-12 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center text-2xl mb-4">
+              <i class="fa-solid fa-tags"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-800 mb-2 font-title">ہول سیل و انتہائی مناسب قیمتیں</h3>
+            <p class="text-xs text-slate-500 leading-relaxed">مارکیٹ سے کم قیمت پر بہترین کپڑے، جیولری، بیوٹی اور جنرل مصنوعات حاصل کریں بغیر کسی اضافی چارجز کے۔</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition text-right">
+            <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-2xl mb-4">
+              <i class="fa-solid fa-truck-ramp-box"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-800 mb-2 font-title">فوری ہوم ڈلیوری بہاولپور</h3>
+            <p class="text-xs text-slate-500 leading-relaxed">بہاولپور کے تمام علاقوں اور قریبی بستیوں میں تیز ترین پارسل ڈلیوری کیش آن ڈلیوری کی سہولت کے ساتھ۔</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition text-right">
+            <div class="w-12 h-12 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center text-2xl mb-4">
+              <i class="fa-solid fa-headset"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-800 mb-2 font-title">براہ راست واٹس ایپ سپورٹ 24/7</h3>
+            <p class="text-xs text-slate-500 leading-relaxed">کسی بھی پراڈکٹ کی تصویر یا تفصیل کے لیے ہمارے واٹس ایپ 0309 7701400 پر رابطہ کریں اور فوری معلومات پائیں۔</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Physical Store Location & Contact Banner -->
+    <section class="py-12 bg-white max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="bg-gradient-to-r from-brand-900 to-slate-900 text-white rounded-3xl p-6 sm:p-10 shadow-xl overflow-hidden relative">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center relative z-10">
+          <div>
+            <span class="bg-amber-400 text-slate-950 text-xs font-extrabold px-3 py-1 rounded-full">دکان پر تشریف لائیں</span>
+            <h2 class="text-2xl sm:text-3xl font-black font-title mt-3 leading-snug">
+              الرحمٰن کلاتھ اینڈ جنرل اسٹور <br>
+              <span class="text-amber-300 font-sans text-xl sm:text-2xl">بہاولپور، نیو اسلامی کالونی</span>
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+              ہماری دکان پر فیملی کے ساتھ تشریف لائیں اور اپنی آنکھوں سے کپڑوں کی کوالٹی، ڈیزائن، جیولری اور جنرل اشیاء دیکھ کر خریداری کریں۔
+            </p>
+
+            <div class="mt-6 space-y-2.5 text-xs sm:text-sm font-medium">
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-location-dot text-amber-400 text-base w-5"></i>
+                <span>پتہ: نیو اسلامی کالونی، بہاولپور، پنجاب، پاکستان</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-solid fa-phone text-emerald-400 text-base w-5"></i>
+                <span>موبائل رابطہ: <a href="tel:03097701400" class="hover:underline font-mono">0309 7701400</a></span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-brands fa-whatsapp text-emerald-400 text-base w-5"></i>
+                <span>واٹس ایپ آن لائن آرڈر: <a href="https://wa.me/923097701400" target="_blank" class="hover:underline font-mono">0309 7701400</a></span>
+              </div>
+              <div class="flex items-center gap-3">
+                <i class="fa-regular fa-clock text-amber-400 text-base w-5"></i>
+                <span>اوقات کار: صبح 9:00 بجے تا رات 11:00 بجے (روزانہ)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick WhatsApp Direct Message Box -->
+          <div class="bg-white/10 backdrop-blur-md p-5 sm:p-6 rounded-2xl border border-white/20">
+            <h3 class="text-base sm:text-lg font-bold text-amber-300 mb-2 font-title">
+              <i class="fa-brands fa-whatsapp text-emerald-400 ml-1"></i> دکاندار کو براہِ راست واٹس ایپ میسج کریں
+            </h3>
+            <p class="text-xs text-slate-300 mb-4">اپنا نام اور ضرورت لکھیں، ہم فوری طور پر آپ کو تصاویر اور ریٹ بھیجیں گے۔</p>
+            
+            <form onsubmit="sendQuickStoreInquiry(event)" class="space-y-3">
+              <div>
+                <input type="text" id="quickInquiryName" required placeholder="آپ کا مبارک نام" class="w-full text-xs px-3.5 py-2.5 rounded-xl bg-white/90 text-slate-900 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-400">
+              </div>
+              <div>
+                <textarea id="quickInquiryMsg" rows="3" required placeholder="آپ کو کس چیز کی معلومات یا آرڈر درکار ہے؟ (مثلاً: لیڈیز لان سوٹ، جیولری، جنرل اشیاء وغیرہ)" class="w-full text-xs px-3.5 py-2.5 rounded-xl bg-white/90 text-slate-900 placeholder:text-slate-500 focus:outline-none focus:ring-2 focus:ring-amber-400"></textarea>
+              </div>
+              <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white text-xs sm:text-sm font-black transition flex items-center justify-center gap-2 shadow-md">
+                <i class="fa-brands fa-whatsapp text-base"></i> واٹس ایپ پر پیغام بھیجیں
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-950 text-slate-300 pt-12 pb-6 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-800 text-right">
+        
+        <!-- Brand Info -->
+        <div class="space-y-3">
+          <div class="flex items-center gap-2">
+            <div class="w-10 h-10 rounded-xl bg-brand-700 flex items-center justify-center text-amber-300 text-lg">
+              <i class="fa-solid fa-store"></i>
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-white font-title">الرحمٰن کلاتھ اینڈ جنرل اسٹور</h3>
+              <p class="text-[10px] text-amber-400 font-nastaliq">بہاولپور، نیو اسلامی کالونی</p>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            بہاولپور کا قابلِ اعتماد فیملی شاپنگ سینٹر جہاں ہر قسم کے ملبوسات، کسٹم جیولری، میک اپ، پرس، بیگز اور گھریلو جنرل آئٹمز باآسانی دستیاب ہیں۔
+          </p>
+          <div class="flex items-center gap-2 pt-1">
+            <a href="https://wa.me/923097701400" target="_blank" class="w-8 h-8 rounded-full bg-emerald-600 hover:bg-emerald-500 flex items-center justify-center text-white transition text-xs">
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+            <a href="tel:03097701400" class="w-8 h-8 rounded-full bg-blue-600 hover:bg-blue-500 flex items-center justify-center text-white transition text-xs">
+              <i class="fa-solid fa-phone"></i>
+            </a>
+            <button onclick="openStoreInfoModal()" class="w-8 h-8 rounded-full bg-amber-600 hover:bg-amber-500 flex items-center justify-center text-white transition text-xs" title="لوکیشن">
+              <i class="fa-solid fa-location-dot"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Categories Links -->
+        <div>
+          <h4 class="text-sm font-bold text-white mb-3 border-r-2 border-brand-500 pr-2">اہم شعبہ جات</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="javascript:void(0)" onclick="filterByCategory('ladies')" class="hover:text-emerald-400 transition">خواتین کے فینسی و پرنٹڈ سوٹس</a></li>
+            <li><a href="javascript:void(0)" onclick="filterByCategory('gents')" class="hover:text-emerald-400 transition">مردانہ شلوار قمیض و واش اینڈ ویئر</a></li>
+            <li><a href="javascript:void(0)" onclick="filterByCategory('kids')" class="hover:text-emerald-400 transition">بچوں کے خوبصورت گارمنٹس</a></li>
+            <li><a href="javascript:void(0)" onclick="filterByCategory('jewelry')" class="hover:text-emerald-400 transition">کسٹم جیولری اور دلہن سیٹ</a></li>
+            <li><a href="javascript:void(0)" onclick="filterByCategory('bags')" class="hover:text-emerald-400 transition">لیڈیز ہینڈ بیگز اور کلچ</a></li>
+            <li><a href="javascript:void(0)" onclick="filterByCategory('beauty')" class="hover:text-emerald-400 transition">کاسمیٹکس اور پرفیومز</a></li>
+          </ul>
+        </div>
+
+        <!-- Store Help Links -->
+        <div>
+          <h4 class="text-sm font-bold text-white mb-3 border-r-2 border-amber-500 pr-2">کسٹمر سروس و رہنمائی</h4>
+          <ul class="space-y-2 text-xs text-slate-400">
+            <li><a href="javascript:void(0)" onclick="openAuthModal()" class="hover:text-emerald-400 transition">کسٹمر لاگ ان / نیا اکاؤنٹ</a></li>
+            <li><a href="javascript:void(0)" onclick="toggleCartDrawer(true)" class="hover:text-emerald-400 transition">میرا شاپنگ کارٹ (تھیلا)</a></li>
+            <li><a href="javascript:void(0)" onclick="openWishlistModal()" class="hover:text-emerald-400 transition">پسندیدہ اشیاء (Wishlist)</a></li>
+            <li><a href="javascript:void(0)" onclick="openAddProductModal()" class="hover:text-emerald-400 transition">دکاندار پورٹل (نئی آئٹم ایڈ کریں)</a></li>
+            <li><a href="https://wa.me/923097701400" target="_blank" class="hover:text-emerald-400 transition">ڈلیوری اور ریٹرن پالیسی</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Box -->
+        <div>
+          <h4 class="text-sm font-bold text-white mb-3 border-r-2 border-brand-500 pr-2">رابطہ کی تفصیل</h4>
+          <div class="space-y-2 text-xs text-slate-300">
+            <p class="flex items-center gap-2">
+              <i class="fa-solid fa-map-pin text-amber-400"></i> نیو اسلامی کالونی، بہاولپور
+            </p>
+            <p class="flex items-center gap-2">
+              <i class="fa-solid fa-phone text-emerald-400"></i> <span class="font-mono">0309 7701400</span>
+            </p>
+            <p class="flex items-center gap-2">
+              <i class="fa-brands fa-whatsapp text-emerald-400"></i> <span class="font-mono">0309 7701400</span>
+            </p>
+            <div class="pt-2">
+              <div class="p-2.5 rounded-xl bg-slate-900 border border-slate-800 text-[11px] text-amber-300 leading-normal">
+                <i class="fa-solid fa-circle-check text-emerald-400 ml-1"></i> ہوم ڈلیوری اور کیش آن ڈلیوری کی مکمل سہولت دستیاب ہے!
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 text-center">
+        <p>© 2025 الرحمٰن کلاتھ اینڈ جنرل اسٹور بہاولپور۔ جملہ حقوق محفوظ ہیں۔</p>
+        <p class="flex items-center gap-1 font-nastaliq">
+          ڈیزائن و ڈیولپمنٹ برائے <span class="text-amber-400 font-bold">الرحمٰن اسٹور بہاولپور</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a href="https://wa.me/923097701400?text=السلام علیکم! الرحمٰن اسٹور بہاولپور سے رابطہ کرنا ہے۔" target="_blank" class="fixed bottom-6 left-6 z-40 bg-emerald-600 hover:bg-emerald-500 text-white w-14 h-14 rounded-full shadow-2xl flex items-center justify-center text-3xl pulse-glow transition transform hover:scale-110" title="واٹس ایپ پر رابطہ کریں">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ==================== MODALS & DRAWERS ==================== -->
+
+  <!-- 1. Shopping Cart Drawer -->
+  <div id="cartDrawerBackdrop" class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-50 transition-opacity duration-300 opacity-0 pointer-events-none" onclick="toggleCartDrawer(false)"></div>
+  <div id="cartDrawer" class="fixed top-0 left-0 h-full w-full max-w-md bg-white shadow-2xl z-50 transform -translate-x-full transition-transform duration-300 flex flex-col text-right">
+    
+    <!-- Drawer Header -->
+    <div class="p-4 bg-brand-900 text-white flex items-center justify-between border-b border-brand-800">
+      <div class="flex items-center gap-2">
+        <i class="fa-solid fa-bag-shopping text-amber-400 text-lg"></i>
+        <h3 class="font-bold text-base font-title">آپ کا شاپنگ کارٹ (تھیلا)</h3>
+      </div>
+      <button onclick="toggleCartDrawer(false)" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+
+    <!-- Free Delivery Progress -->
+    <div class="bg-amber-50 px-4 py-2.5 border-b border-amber-200 text-xs">
+      <div id="freeDeliveryStatus" class="font-bold text-amber-900 flex items-center justify-between mb-1">
+        <span>مفت ڈلیوری کے لیے 2,000 روپے کی خریداری کریں</span>
+        <span id="freeDeliveryPercent">0%</span>
+      </div>
+      <div class="w-full bg-amber-200 h-2 rounded-full overflow-hidden">
+        <div id="freeDeliveryProgressBar" class="bg-brand-600 h-full transition-all duration-300" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <!-- Drawer Items List -->
+    <div id="cartItemsList" class="flex-grow overflow-y-auto p-4 space-y-3">
+      <!-- Injected via JS -->
+    </div>
+
+    <!-- Empty Cart State -->
+    <div id="cartEmptyState" class="hidden flex-col items-center justify-center p-8 text-center flex-grow">
+      <div class="w-16 h-16 rounded-full bg-slate-100 flex items-center justify-center text-slate-400 text-2xl mb-3">
+        <i class="fa-solid fa-basket-shopping"></i>
+      </div>
+      <h4 class="font-bold text-slate-700 text-sm">آپ کا کارٹ بالکل خالی ہے!</h4>
+      <p class="text-xs text-slate-500 mt-1">سٹور سے اپنی پسندیدہ پراڈکٹس منتخب کر کے شامل کریں۔</p>
+      <button onclick="toggleCartDrawer(false)" class="mt-4 px-4 py-2 bg-brand-700 text-white text-xs font-bold rounded-xl">
+        خریداری شروع کریں
+      </button>
+    </div>
+
+    <!-- Drawer Footer / Summary -->
+    <div id="cartFooter" class="p-4 bg-slate-50 border-t border-slate-200 space-y-3">
+      <div class="space-y-1.5 text-xs text-slate-600">
+        <div class="flex justify-between">
+          <span>سب ٹوٹل:</span>
+          <span id="cartSubtotal" class="font-bold text-slate-900">0 روپے</span>
+        </div>
+        <div class="flex justify-between">
+          <span>ہوم ڈلیوری چارجز:</span>
+          <span id="cartDeliveryCharges" class="font-bold text-emerald-600">مفت</span>
+        </div>
+        <div class="flex justify-between text-sm font-black text-brand-950 pt-2 border-t border-slate-200">
+          <span>کل رقم:</span>
+          <span id="cartGrandTotal" class="text-brand-700">0 روپے</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2 pt-1">
+        <button onclick="openCheckoutModal('cart')" class="w-full py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition">
+          <i class="fa-solid fa-check"></i> آرڈر مکمل کریں
+        </button>
+        <button onclick="sendCartToWhatsApp()" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow transition">
+          <i class="fa-brands fa-whatsapp text-sm"></i> واٹس ایپ آرڈر
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 2. Quick Buy / Checkout Modal -->
+  <div id="checkoutModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 text-right">
+      
+      <div class="p-4 bg-gradient-to-r from-brand-900 to-brand-800 text-white flex items-center justify-between rounded-t-3xl">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-truck-fast text-amber-400"></i>
+          <h3 class="font-bold text-sm sm:text-base font-title">آرڈر اور ڈلیوری فارم (بہاولپور و دیگر شہر)</h3>
+        </div>
+        <button onclick="closeModal('checkoutModal')" class="text-white/80 hover:text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <form onsubmit="handlePlaceOrder(event)" class="p-5 sm:p-6 space-y-4">
+        
+        <!-- Order Items Summary Box -->
+        <div id="checkoutSummaryBox" class="p-3 bg-amber-50/70 rounded-2xl border border-amber-200 text-xs">
+          <div class="font-bold text-slate-800 mb-1 flex items-center justify-between">
+            <span>آرڈر کی تفصیل:</span>
+            <span id="checkoutTotalBadge" class="text-brand-700 font-black">0 روپے</span>
+          </div>
+          <div id="checkoutItemsList" class="text-slate-600 space-y-1 max-h-24 overflow-y-auto">
+            <!-- items -->
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">آپ کا مکمل نام *</label>
+            <input type="text" id="custName" required placeholder="مثال: محمد احمد" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">موبائل / واٹس ایپ نمبر *</label>
+            <input type="tel" id="custPhone" required placeholder="مثال: 03001234567" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600 text-left" dir="ltr">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">شہر *</label>
+            <input type="text" id="custCity" required value="بہاولپور" placeholder="بہاولپور یا دیگر شہر" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">قریبی مشہور جگہ / کالونی</label>
+            <input type="text" id="custArea" placeholder="مثال: نیو اسلامی کالونی / ماڈل ٹاؤن" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">مکمل پتہ برائے ہوم ڈلیوری *</label>
+          <textarea id="custAddress" rows="2" required placeholder="مکان نمبر، گلی نمبر، محلہ یا مکمل پتہ درج کریں..." class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600"></textarea>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">طریقہ ادائیگی (Payment Method)</label>
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <label class="flex items-center gap-2 p-2.5 rounded-xl border border-brand-500 bg-brand-50/50 cursor-pointer font-bold text-brand-900">
+              <input type="radio" name="payMethod" value="COD" checked class="text-brand-600">
+              <span>کیش آن ڈلیوری (نقد)</span>
+            </label>
+            <label class="flex items-center gap-2 p-2.5 rounded-xl border border-slate-200 hover:bg-slate-50 cursor-pointer font-bold text-slate-700">
+              <input type="radio" name="payMethod" value="JazzCash / EasyPaisa" class="text-brand-600">
+              <span>جاز کیش / ایزی پیسہ</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="pt-2 flex items-center gap-3">
+          <button type="submit" class="flex-1 py-3 rounded-xl bg-gradient-to-r from-brand-700 to-brand-600 hover:from-brand-800 hover:to-brand-700 text-white font-extrabold text-sm shadow-md transition">
+            <i class="fa-solid fa-paper-plane ml-1"></i> آرڈر کنفرم کریں (Confirm Order)
+          </button>
+          <button type="button" onclick="closeModal('checkoutModal')" class="px-4 py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+            منسوخ
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 3. User Login & Registration Modal -->
+  <div id="authModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-100 text-right">
+      
+      <!-- Auth Header Tabs -->
+      <div class="p-4 bg-brand-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <div class="w-8 h-8 rounded-lg bg-amber-400 text-slate-900 flex items-center justify-center font-bold">
+            <i class="fa-solid fa-user-lock text-sm"></i>
+          </div>
+          <div>
+            <h3 class="font-bold text-sm sm:text-base font-title">کسٹمر لاگ ان و رجسٹریشن</h3>
+            <p class="text-[10px] text-amber-300">الرحمٰن کلاتھ اینڈ جنرل اسٹور</p>
+          </div>
+        </div>
+        <button onclick="closeModal('authModal')" class="text-white/80 hover:text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <!-- Tab Switch Buttons -->
+      <div class="flex border-b border-slate-200 bg-slate-50 text-xs font-bold">
+        <button onclick="switchAuthTab('login')" id="tabLoginBtn" class="flex-1 py-3 border-b-2 border-brand-700 text-brand-800 bg-white">
+          لاگ ان کریں (Login)
+        </button>
+        <button onclick="switchAuthTab('register')" id="tabRegisterBtn" class="flex-1 py-3 border-b-2 border-transparent text-slate-500 hover:text-slate-800">
+          نیا اکاؤنٹ بنائیں (Register)
+        </button>
+      </div>
+
+      <div class="p-6">
+        
+        <!-- Logged In User State Dashboard View -->
+        <div id="authLoggedInView" class="hidden space-y-4 text-center">
+          <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto text-2xl">
+            <i class="fa-solid fa-user-check"></i>
+          </div>
+          <div>
+            <h4 class="text-base font-bold text-slate-900" id="loggedInUserName">خوش آمدید کسٹمر!</h4>
+            <p class="text-xs text-slate-500" id="loggedInUserPhone">03000000000</p>
+          </div>
+          <div class="p-3 bg-slate-50 rounded-2xl border border-slate-200 text-xs text-right space-y-1">
+            <div class="font-bold text-brand-900">الرحمٰن اسٹور کسٹمر مراعات:</div>
+            <div class="text-slate-600">✓ آپ کے آرڈرز کا ریکارڈ محفوظ ہے</div>
+            <div class="text-slate-600">✓ بہاولپور میں خصوصی ڈسکاؤنٹ حاصل کریں</div>
+          </div>
+          <button onclick="handleUserLogout()" class="w-full py-2.5 rounded-xl bg-rose-50 text-rose-600 border border-rose-200 hover:bg-rose-100 text-xs font-bold transition">
+            لاگ آؤٹ کریں (Logout)
+          </button>
+        </div>
+
+        <!-- Login Form -->
+        <form id="loginForm" onsubmit="handleLoginSubmit(event)" class="space-y-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">موبائل نمبر یا ای میل</label>
+            <div class="relative">
+              <input type="text" id="loginIdentifier" required placeholder="03001234567 یا ای میل درج کریں" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+              <i class="fa-solid fa-phone text-slate-400 absolute left-3 top-3 text-xs"></i>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">پاس ورڈ</label>
+            <div class="relative">
+              <input type="password" id="loginPassword" required placeholder="پاس ورڈ درج کریں" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+              <i class="fa-solid fa-lock text-slate-400 absolute left-3 top-3 text-xs"></i>
+            </div>
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white text-xs font-bold shadow transition">
+            لاگ ان کریں
+          </button>
+          <div class="text-center pt-2">
+            <span class="text-xs text-slate-500">اکاؤنٹ نہیں ہے؟ </span>
+            <button type="button" onclick="switchAuthTab('register')" class="text-xs text-brand-700 font-bold hover:underline">یہاں مفت رجسٹر ہوں</button>
+          </div>
+        </form>
+
+        <!-- Register Form -->
+        <form id="registerForm" onsubmit="handleRegisterSubmit(event)" class="space-y-3 hidden">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">آپ کا مکمل نام *</label>
+            <input type="text" id="regName" required placeholder="اپنا نام لکھیں" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">موبائل / واٹس ایپ نمبر *</label>
+            <input type="tel" id="regPhone" required placeholder="03001234567" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600 text-left" dir="ltr">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">شہر و پتہ</label>
+            <input type="text" id="regCity" placeholder="بہاولپور، نیو اسلامی کالونی" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">پاس ورڈ مقرر کریں *</label>
+            <input type="password" id="regPassword" required placeholder="مضبوط پاس ورڈ بنائیں" class="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow transition">
+            رجسٹر کریں اور اکاؤنٹ بنائیں
+          </button>
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Add Product Modal (For Shopkeeper / Store Management) -->
+  <div id="addProductModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-100 text-right">
+      
+      <div class="p-4 bg-gradient-to-r from-amber-600 to-amber-700 text-slate-950 flex items-center justify-between rounded-t-3xl">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-plus-circle text-slate-950 text-lg"></i>
+          <h3 class="font-black text-sm sm:text-base font-title">دکاندار پینل: نئی پراڈکٹ شامل کریں</h3>
+        </div>
+        <button onclick="closeModal('addProductModal')" class="text-slate-950/80 hover:text-slate-950">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <form onsubmit="handleAddNewProduct(event)" class="p-5 sm:p-6 space-y-3.5">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">پراڈکٹ کا نام (اردو میں) *</label>
+          <input type="text" id="newProdName" required placeholder="مثلاً: خواتین فینسی شفون 3 پیس سوٹ" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">کیٹیگری منتخب کریں *</label>
+            <select id="newProdCategory" required class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600 bg-white">
+              <option value="ladies">خواتین کے کپڑے (Ladies)</option>
+              <option value="gents">مردانہ ورائٹی و کپڑے (Gents)</option>
+              <option value="kids">بچوں کے کپڑے (Kids)</option>
+              <option value="jewelry">کسٹم جیولری و ایکسیسریز</option>
+              <option value="bags">بیگز اور پرس (Bags)</option>
+              <option value="beauty">بیوٹی و کاسمیٹکس (Beauty)</option>
+              <option value="general">جنرل اسٹور و گھریلو اشیاء</option>
+              <option value="gifts">گفٹ آئٹمز و کھلونے</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">پراڈکٹ بیج / ٹیگ</label>
+            <select id="newProdBadge" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600 bg-white">
+              <option value="نیا اسٹاک">نیا اسٹاک (New)</option>
+              <option value="مقبول ترین">مقبول ترین (Hot)</option>
+              <option value="سیل آفر">سیل آفر (Sale)</option>
+              <option value="خاص پیشکش">خاص پیشکش (Special)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">اصل قیمت (روپے) *</label>
+            <input type="number" id="newProdPrice" required placeholder="2500" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 mb-1">پرانی قیمت (کٹ لگنے والی)</label>
+            <input type="number" id="newProdOriginalPrice" placeholder="3200" class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600">
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">تصویر کا لنک (Image URL)</label>
+          <input type="url" id="newProdImage" placeholder="https://images.unsplash.com/..." class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600 text-left" dir="ltr">
+          <p class="text-[10px] text-slate-400 mt-0.5">خالی چھوڑنے پر خودکار خوبصورت تصویر لگ جائے گی۔</p>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 mb-1">مختصر تفصیل</label>
+          <textarea id="newProdDesc" rows="2" placeholder="کپڑے کا فیبرک، سائز یا آئٹم کی تفصیل درج کریں..." class="w-full text-xs px-3 py-2.5 rounded-xl border border-slate-300 focus:outline-none focus:border-brand-600"></textarea>
+        </div>
+
+        <div class="pt-2 flex items-center gap-3">
+          <button type="submit" class="flex-1 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold text-xs shadow transition">
+            اسٹور میں شامل کریں
+          </button>
+          <button type="button" onclick="closeModal('addProductModal')" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold transition">
+            بند کریں
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- 5. Wishlist Modal -->
+  <div id="wishlistModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-lg w-full max-h-[85vh] overflow-y-auto shadow-2xl border border-slate-100 text-right">
+      <div class="p-4 bg-rose-600 text-white flex items-center justify-between rounded-t-3xl">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-heart text-amber-300"></i>
+          <h3 class="font-bold text-sm sm:text-base font-title">آپ کی پسندیدہ اشیاء (Wishlist)</h3>
+        </div>
+        <button onclick="closeModal('wishlistModal')" class="text-white/80 hover:text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+
+      <div id="wishlistContent" class="p-4 space-y-3">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Store Info / Location Modal -->
+  <div id="storeInfoModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-100 text-right">
+      <div class="p-4 bg-brand-900 text-white flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i class="fa-solid fa-location-dot text-amber-400"></i>
+          <h3 class="font-bold text-base font-title">الرحمٰن اسٹور بہاولپور لوکیشن</h3>
+        </div>
+        <button onclick="closeModal('storeInfoModal')" class="text-white/80 hover:text-white">
+          <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-4 text-xs sm:text-sm">
+        <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200">
+          <h4 class="font-bold text-brand-900 text-sm mb-1 font-title">الرحمٰن کلاتھ اینڈ جنرل اسٹور</h4>
+          <p class="text-slate-700">📍 پتہ: نیو اسلامی کالونی، بہاولپور، پنجاب، پاکستان</p>
+          <p class="text-slate-700 mt-1">📞 موبائل و واٹس ایپ: 0309 7701400</p>
+        </div>
+        <p class="text-slate-600 leading-relaxed">
+          ہماری دکان پر وزٹ کریں اور پرسکون ماحول میں کپڑے، جیولری، بیگز اور گھریلو سامان کی فیملی شاپنگ کریں۔ پورے بہاولپور میں گھر بیٹھے ہوم ڈلیوری بھی حاصل کر سکتے ہیں۔
+        </p>
+        <div class="pt-2 flex flex-col gap-2">
+          <a href="https://wa.me/923097701400?text=السلام علیکم! مجھے الرحمٰن اسٹور بہاولپور کی لوکیشن درکار ہے۔" target="_blank" class="w-full py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-center transition flex items-center justify-center gap-2">
+            <i class="fa-brands fa-whatsapp text-base"></i> واٹس ایپ پر لائیو لوکیشن منگوائیں
+          </a>
+          <a href="tel:03097701400" class="w-full py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-center transition flex items-center justify-center gap-2">
+            <i class="fa-solid fa-phone"></i> ابھی فون کال کریں
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick View Product Modal -->
+  <div id="quickViewModal" class="fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+    <div id="quickViewContent" class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-100 text-right">
+      <!-- Injected by JS -->
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // --- Store Initial Products Data ---
+    const initialProducts = [
+      // 1. Ladies
+      {
+        id: 1,
+        name: "خواتین فینسی کڑھائی والا شفون 3 پیس سوٹ",
+        category: "ladies",
+        categoryUrdu: "خواتین کے کپڑے",
+        price: 2850,
+        originalPrice: 3500,
+        discount: "18% رعایت",
+        badge: "سیل آفر",
+        rating: 5,
+        ratingCount: 42,
+        image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80",
+        desc: "اعلیٰ کوالٹی شفون دوپٹہ اور نفیس کڑھائی والی قمیض، پارٹی اور تقریبات کے لیے بہترین انتخاب۔"
+      },
+      {
+        id: 2,
+        name: "پریمیم لان ڈیجیٹل پرنٹڈ تھری پیس سوٹ",
+        category: "ladies",
+        categoryUrdu: "خواتین کے کپڑے",
+        price: 1950,
+        originalPrice: 2400,
+        discount: "19% رعایت",
+        badge: "نیا اسٹاک",
+        rating: 4.8,
+        ratingCount: 35,
+        image: "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=600&q=80",
+        desc: "پائیدار اور ٹھنڈی لان کا دلکش سوٹ، خوبصورت رنگ اور پکا پرنٹ۔"
+      },
+      // 2. Gents
+      {
+        id: 3,
+        name: "مردانہ پریمیم واش اینڈ ویئر سوٹ (شاہی کاٹن)",
+        category: "gents",
+        categoryUrdu: "مردانہ ورائٹی",
+        price: 2100,
+        originalPrice: 2700,
+        discount: "22% رعایت",
+        badge: "مقبول ترین",
+        rating: 4.9,
+        ratingCount: 56,
+        image: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=80",
+        desc: "سلوٹ پروف فیبرک، آرام دہ، شاندار فال اور پائیدار رنگ۔ مردانہ مکمل سوٹ۔"
+      },
+      {
+        id: 4,
+        name: "مردانہ کڑھائی والا کُرتا اور شلوار پیس",
+        category: "gents",
+        categoryUrdu: "مردانہ ورائٹی",
+        price: 1850,
+        originalPrice: 2300,
+        discount: "20% رعایت",
+        badge: "خاص پیشکش",
+        rating: 4.7,
+        ratingCount: 28,
+        image: "https://images.unsplash.com/photo-1597983073493-88cd35cf93b0?auto=format&fit=crop&w=600&q=80",
+        desc: "نفاست سے تیار شدہ کڑھائی بین کالر کے ساتھ شاندار ڈیزائن۔"
+      },
+      // 3. Kids
+      {
+        id: 5,
+        name: "بچوں کا خوبصورت فینسی بابا سوٹ (2 تا 8 سال)",
+        category: "kids",
+        categoryUrdu: "بچوں کے کپڑے",
+        price: 1350,
+        originalPrice: 1750,
+        discount: "23% رعایت",
+        badge: "نیا اسٹاک",
+        rating: 5,
+        ratingCount: 19,
+        image: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80",
+        desc: "بچوں کی جلد کے لیے انتہائی نرم اور آرام دہ فینسی کپڑا۔"
+      },
+      {
+        id: 6,
+        name: "بیبی گرل فینسی فراک پارٹی ویئر",
+        category: "kids",
+        categoryUrdu: "بچوں کے کپڑے",
+        price: 1450,
+        originalPrice: 1900,
+        discount: "24% رعایت",
+        badge: "سیل آفر",
+        rating: 4.8,
+        ratingCount: 22,
+        image: "https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=600&q=80",
+        desc: "خوبصورت نیٹ اور لیس والی پریوں جیسی فراک۔"
+      },
+      // 4. Jewelry
+      {
+        id: 7,
+        name: "کسٹم گولڈ پلیٹڈ برائیڈل نیکلس سیٹ و بالیاں",
+        category: "jewelry",
+        categoryUrdu: "کسٹم جیولری",
+        price: 1650,
+        originalPrice: 2200,
+        discount: "25% رعایت",
+        badge: "مقبول ترین",
+        rating: 5,
+        ratingCount: 64,
+        image: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80",
+        desc: "شاندار گولڈن چمک، نگینے اور پائیدار پالش کے ساتھ مکمل سیٹ۔"
+      },
+      {
+        id: 8,
+        name: "فینسی چوڑیوں اور کڑوں کا خوبصورت سیٹ",
+        category: "jewelry",
+        categoryUrdu: "کسٹم جیولری",
+        price: 850,
+        originalPrice: 1100,
+        discount: "22% رعایت",
+        badge: "نیا اسٹاک",
+        rating: 4.7,
+        ratingCount: 31,
+        image: "https://images.unsplash.com/photo-1611591475155-42e9fba5ce55?auto=format&fit=crop&w=600&q=80",
+        desc: "ہاتھوں کی خوبصورتی بڑھانے والے فینسی کڑے اور چوڑیاں۔"
+      },
+      // 5. Bags
+      {
+        id: 9,
+        name: "لیڈیز پریمیم لیدر ہینڈ بیگ اور کلچ کومبو",
+        category: "bags",
+        categoryUrdu: "بیگز اور پرس",
+        price: 1950,
+        originalPrice: 2600,
+        discount: "25% رعایت",
+        badge: "خاص پیشکش",
+        rating: 4.9,
+        ratingCount: 47,
+        image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80",
+        desc: "مضبوط زپ اور وافر جگہ والا دلکش لیڈیز شولڈر بیگ۔"
+      },
+      // 6. Beauty
+      {
+        id: 10,
+        name: "مکمل برائیڈل میک اپ کٹ اور لپ اسٹک سیٹ",
+        category: "beauty",
+        categoryUrdu: "بیوٹی و میک اپ",
+        price: 2200,
+        originalPrice: 2900,
+        discount: "24% رعایت",
+        badge: "سیل آفر",
+        rating: 5,
+        ratingCount: 52,
+        image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+        desc: "اعلیٰ برانڈڈ کاسمیٹکس، فاؤنڈیشن، لپ گلوس اور آئی شیڈو پیلیٹ۔"
+      },
+      // 7. General Store
+      {
+        id: 11,
+        name: "گھریلو استعمال گروسری و جنرل فیملی پیک",
+        category: "general",
+        categoryUrdu: "جنرل اسٹور اشیاء",
+        price: 1550,
+        originalPrice: 1950,
+        discount: "20% رعایت",
+        badge: "مقبول ترین",
+        rating: 4.8,
+        ratingCount: 38,
+        image: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=600&q=80",
+        desc: "روزمرہ ضرورت کی معیاری اشیاء، ڈٹرجنٹ، شیمپو، صابن اور گھریلو سامان۔"
+      },
+      // 8. Gifts & Toys
+      {
+        id: 12,
+        name: "خوبصورت گفٹ آئٹم و بچوں کی ریموٹ کار ٹوائے",
+        category: "gifts",
+        categoryUrdu: "گفٹس و کھلونے",
+        price: 1250,
+        originalPrice: 1600,
+        discount: "21% رعایت",
+        badge: "نیا اسٹاک",
+        rating: 4.9,
+        ratingCount: 26,
+        image: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=600&q=80",
+        desc: "سالگرہ اور تحائف کے لیے بہترین کھلونا و ڈیکوریشن آئٹم۔"
+      }
+    ];
+
+    // --- State Variables ---
+    let products = JSON.parse(localStorage.getItem('alrehman_products')) || initialProducts;
+    let cart = JSON.parse(localStorage.getItem('alrehman_cart')) || [];
+    let wishlist = JSON.parse(localStorage.getItem('alrehman_wishlist')) || [];
+    let currentUser = JSON.parse(localStorage.getItem('alrehman_user')) || null;
+    let currentCategory = 'all';
+    let currentSearchTerm = '';
+    let currentSort = 'featured';
+    let directBuyItem = null;
+
+    // --- Initialize on Page Load ---
+    document.addEventListener('DOMContentLoaded', () => {
+      renderProducts();
+      updateCartUI();
+      updateWishlistUI();
+      updateAuthUI();
+    });
+
+    // --- Toast Notification Helper ---
+    function showToast(message, type = 'success') {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      const bg = type === 'success' ? 'bg-brand-900 border-emerald-400 text-white' : 'bg-rose-900 border-rose-400 text-white';
+      const icon = type === 'success' ? 'fa-circle-check text-emerald-400' : 'fa-circle-exclamation text-rose-400';
+
+      toast.className = `custom-toast px-4 py-3 rounded-2xl border shadow-xl flex items-center gap-3 text-xs sm:text-sm font-bold ${bg}`;
+      toast.innerHTML = `<i class="fa-solid ${icon} text-base"></i><span>${message}</span>`;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(10px)';
+        toast.style.transition = 'all 0.3s ease';
+        setTimeout(() => toast.remove(), 300);
+      }, 3000);
+    }
+
+    // --- Render Products Function ---
+    function renderProducts() {
+      const grid = document.getElementById('productsGrid');
+      const emptyState = document.getElementById('noProductsFound');
+      const countInfo = document.getElementById('productCountInfo');
+
+      let filtered = products.filter(p => {
+        const matchesCategory = (currentCategory === 'all' || p.category === currentCategory);
+        const matchesSearch = !currentSearchTerm || 
+          p.name.toLowerCase().includes(currentSearchTerm.toLowerCase()) || 
+          (p.desc && p.desc.toLowerCase().includes(currentSearchTerm.toLowerCase())) ||
+          (p.categoryUrdu && p.categoryUrdu.toLowerCase().includes(currentSearchTerm.toLowerCase()));
+        return matchesCategory && matchesSearch;
+      });
+
+      // Sorting
+      if (currentSort === 'price-low') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (currentSort === 'price-high') {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (currentSort === 'discount') {
+        filtered.sort((a, b) => (b.originalPrice - b.price) - (a.originalPrice - a.price));
+      }
+
+      countInfo.innerText = `${filtered.length} اشیاء دستیاب ہیں`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      grid.innerHTML = filtered.map(item => {
+        const isWish = wishlist.includes(item.id);
+        const discountAmt = item.originalPrice ? (item.originalPrice - item.price) : 0;
+        
+        return `
+          <div class="group bg-white rounded-3xl border border-slate-200/80 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between overflow-hidden relative">
+            
+            <!-- Product Image & Badges -->
+            <div class="relative h-56 sm:h-60 overflow-hidden bg-slate-100 cursor-pointer" onclick="openQuickView(${item.id})">
+              <img src="${item.image}" alt="${item.name}" class="w-full h-full object-cover group-hover:scale-108 transition-transform duration-500">
+              
+              <!-- Badge -->
+              <div class="absolute top-3 right-3 flex flex-col gap-1 items-end">
+                <span class="bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 text-[10px] sm:text-xs font-black px-2.5 py-0.5 rounded-full shadow-md">
+                  ${item.badge || 'الرحمٰن اسپیشل'}
+                </span>
+                ${discountAmt > 0 ? `
+                  <span class="bg-rose-600 text-white text-[10px] font-bold px-2 py-0.5 rounded-full shadow-sm">
+                    ${item.discount || 'بڑی بچت'}
+                  </span>
+                ` : ''}
+              </div>
+
+              <!-- Wishlist Heart Button -->
+              <button onclick="event.stopPropagation(); toggleWishlistItem(${item.id})" class="absolute top-3 left-3 w-8 h-8 rounded-full bg-white/90 hover:bg-white text-slate-700 hover:text-rose-600 flex items-center justify-center shadow-md transition transform active:scale-90">
+                <i class="fa-${isWish ? 'solid text-rose-500' : 'regular'} fa-heart text-sm"></i>
+              </button>
+
+              <!-- Quick View Overlay hint -->
+              <div class="absolute inset-x-0 bottom-0 py-1.5 bg-slate-950/60 backdrop-blur-xs text-white text-center text-[10px] font-bold opacity-0 group-hover:opacity-100 transition-opacity">
+                <i class="fa-regular fa-eye ml-1"></i> تفصیل اور بڑا سائز دیکھیں
+              </div>
+            </div>
+
+            <!-- Product Details -->
+            <div class="p-4 flex flex-col justify-between flex-grow text-right">
+              <div>
+                <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1">
+                  <span class="text-brand-700 font-bold bg-brand-50 px-2 py-0.5 rounded-md">${item.categoryUrdu || 'جنرل'}</span>
+                  <div class="flex items-center gap-1 text-amber-500">
+                    <i class="fa-solid fa-star text-xs"></i>
+                    <span class="font-bold text-slate-700">${item.rating || 5}</span>
+                    <span class="text-[10px] text-slate-400">(${item.ratingCount || 10})</span>
+                  </div>
+                </div>
+
+                <h3 onclick="openQuickView(${item.id})" class="text-sm sm:text-base font-bold text-slate-900 hover:text-brand-700 cursor-pointer line-clamp-2 leading-snug">
+                  ${item.name}
+                </h3>
+
+                <p class="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
+                  ${item.desc || 'الرحمٰن کلاتھ اینڈ جنرل اسٹور کی معیاری پیشکش۔'}
+                </p>
+              </div>
+
+              <!-- Price & Order Action Buttons -->
+              <div class="pt-4 mt-2 border-t border-slate-100">
+                <div class="flex items-baseline justify-between mb-3">
+                  <div class="flex items-baseline gap-2">
+                    <span class="text-lg sm:text-xl font-black text-brand-900">${item.price.toLocaleString()} <span class="text-xs font-semibold">روپے</span></span>
+                    ${item.originalPrice ? `
+                      <span class="text-xs text-slate-400 line-through">${item.originalPrice.toLocaleString()}</span>
+                    ` : ''}
+                  </div>
+                  <span class="text-[10px] text-emerald-600 font-bold bg-emerald-50 px-1.5 py-0.5 rounded">موجود اسٹاک</span>
+                </div>
+
+                <!-- Two Buttons: Add to Cart & Buy Now -->
+                <div class="grid grid-cols-2 gap-2">
+                  <button onclick="addToCart(${item.id})" class="py-2.5 px-2 rounded-xl bg-slate-100 hover:bg-brand-50 hover:text-brand-800 text-slate-800 text-xs font-bold transition flex items-center justify-center gap-1 border border-slate-200">
+                    <i class="fa-solid fa-cart-plus text-brand-600"></i> کارٹ میں شامل کریں
+                  </button>
+                  <button onclick="buyNowSingle(${item.id})" class="py-2.5 px-2 rounded-xl bg-gradient-to-r from-brand-700 to-brand-600 hover:from-brand-800 hover:to-brand-700 text-white text-xs font-extrabold shadow-sm transition flex items-center justify-center gap-1">
+                    <i class="fa-solid fa-bolt text-amber-300"></i> ابھی خریدیں
+                  </button>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+        `;
+      }).join('');
+    }
+
+    // --- Category Filter Handler ---
+    function filterByCategory(cat) {
+      currentCategory = cat;
+      
+      // Update Title
+      const catTitles = {
+        all: 'تمام دستیاب مصنوعات',
+        ladies: 'خواتین کے فینسی و کیژول ملبوسات',
+        gents: 'مردانہ ورائٹی و سوٹس',
+        kids: 'بچوں کے خوبصورت گارمنٹس',
+        jewelry: 'کسٹم جیولری و فیشن ایکسیسریز',
+        bags: 'لیڈیز ہینڈ بیگز اور پرس',
+        beauty: 'بیوٹی پراڈکٹس اور کاسمیٹکس',
+        general: 'جنرل اسٹور و گھریلو اشیاء',
+        gifts: 'گفٹس، تحائف اور کھلونے'
+      };
+      document.getElementById('currentCategoryTitle').innerText = catTitles[cat] || 'مصنوعات کی فہرست';
+
+      // Update Active Category Pill Buttons
+      document.querySelectorAll('.category-pill').forEach(btn => {
+        if (btn.dataset.cat === cat) {
+          btn.classList.add('bg-brand-700', 'text-white');
+          btn.classList.remove('bg-white', 'text-slate-700');
+        } else {
+          btn.classList.remove('bg-brand-700', 'text-white');
+          btn.classList.add('bg-white', 'text-slate-700');
+        }
+      });
+
+      renderProducts();
+    }
+
+    // --- Search Handler ---
+    function handleSearch(val) {
+      currentSearchTerm = val.trim();
+      renderProducts();
+    }
+
+    // --- Sort Handler ---
+    function handleSort(val) {
+      currentSort = val;
+      renderProducts();
+    }
+
+    // --- Cart Operations ---
+    function addToCart(productId, qty = 1) {
+      const prod = products.find(p => p.id === productId);
+      if (!prod) return;
+
+      const existing = cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += qty;
+      } else {
+        cart.push({
+          id: prod.id,
+          name: prod.name,
+          price: prod.price,
+          image: prod.image,
+          categoryUrdu: prod.categoryUrdu,
+          qty: qty
+        });
+      }
+
+      saveCart();
+      updateCartUI();
+      showToast(`"${prod.name.substring(0, 25)}..." کارٹ میں شامل کر دیا گیا!`);
+    }
+
+    function changeCartQty(productId, delta) {
+      const item = cart.find(i => i.id === productId);
+      if (!item) return;
+
+      item.qty += delta;
+      if (item.qty <= 0) {
+        cart = cart.filter(i => i.id !== productId);
+      }
+
+      saveCart();
+      updateCartUI();
+    }
+
+    function removeFromCart(productId) {
+      cart = cart.filter(i => i.id !== productId);
+      saveCart();
+      updateCartUI();
+      showToast('آئٹم کارٹ سے ہٹا دی گئی', 'error');
+    }
+
+    function saveCart() {
+      localStorage.setItem('alrehman_cart', JSON.stringify(cart));
+    }
+
+    function updateCartUI() {
+      const badge = document.getElementById('cartBadge');
+      const navTotal = document.getElementById('cartTotalPriceNav');
+      const list = document.getElementById('cartItemsList');
+      const emptyState = document.getElementById('cartEmptyState');
+      const footer = document.getElementById('cartFooter');
+      const subtotalEl = document.getElementById('cartSubtotal');
+      const grandTotalEl = document.getElementById('cartGrandTotal');
+      const progressBar = document.getElementById('freeDeliveryProgressBar');
+      const progressPercent = document.getElementById('freeDeliveryPercent');
+      const freeDeliveryStatus = document.getElementById('freeDeliveryStatus');
+
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+      const subtotal = cart.reduce((sum, item) => sum + (item.price * item.qty), 0);
+
+      badge.innerText = totalItems;
+      navTotal.innerText = `${subtotal.toLocaleString()} روپے`;
+      subtotalEl.innerText = `${subtotal.toLocaleString()} روپے`;
+      grandTotalEl.innerText = `${subtotal.toLocaleString()} روپے`;
+
+      // Free delivery calc (2000 Target)
+      const target = 2000;
+      const pct = Math.min(100, Math.round((subtotal / target) * 100));
+      progressBar.style.width = `${pct}%`;
+      progressPercent.innerText = `${pct}%`;
+
+      if (subtotal >= target) {
+        freeDeliveryStatus.innerHTML = `<span>🎉 مبارک ہو! آپ کو <b>مفت ہوم ڈلیوری</b> ملے گی!</span>`;
+      } else {
+        const remaining = target - subtotal;
+        freeDeliveryStatus.innerHTML = `<span>مفت ڈلیوری کے لیے مزید <b>${remaining.toLocaleString()} روپے</b> کا سامان شامل کریں</span>`;
+      }
+
+      if (cart.length === 0) {
+        list.innerHTML = '';
+        emptyState.classList.remove('hidden');
+        emptyState.classList.add('flex');
+        footer.classList.add('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      emptyState.classList.remove('flex');
+      footer.classList.remove('hidden');
+
+      list.innerHTML = cart.map(item => `
+        <div class="flex items-center gap-3 p-3 bg-slate-50 rounded-2xl border border-slate-200">
+          <img src="${item.image}" alt="${item.name}" class="w-16 h-16 rounded-xl object-cover shrink-0 border border-slate-200">
+          <div class="flex-grow">
+            <h4 class="text-xs font-bold text-slate-900 line-clamp-1">${item.name}</h4>
+            <div class="text-xs font-black text-brand-700 mt-0.5">${item.price.toLocaleString()} روپے</div>
+            
+            <!-- Qty Counter -->
+            <div class="flex items-center justify-between mt-2">
+              <div class="flex items-center gap-2 bg-white px-2 py-0.5 rounded-lg border border-slate-300">
+                <button onclick="changeCartQty(${item.id}, -1)" class="text-xs text-slate-500 hover:text-rose-600 px-1 font-bold">-</button>
+                <span class="text-xs font-bold text-slate-800 px-1.5">${item.qty}</span>
+                <button onclick="changeCartQty(${item.id}, 1)" class="text-xs text-slate-500 hover:text-emerald-600 px-1 font-bold">+</button>
+              </div>
+              <button onclick="removeFromCart(${item.id})" class="text-rose-500 hover:text-rose-700 text-xs" title="ہٹائیں">
+                <i class="fa-solid fa-trash-can"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleCartDrawer(open) {
+      const drawer = document.getElementById('cartDrawer');
+      const backdrop = document.getElementById('cartDrawerBackdrop');
+
+      if (open) {
+        backdrop.classList.remove('pointer-events-none', 'opacity-0');
+        backdrop.classList.add('opacity-100');
+        drawer.classList.remove('-translate-x-full');
+      } else {
+        backdrop.classList.remove('opacity-100');
+        backdrop.classList.add('opacity-0', 'pointer-events-none');
+        drawer.classList.add('-translate-x-full');
+      }
+    }
+
+    // --- Wishlist System ---
+    function toggleWishlistItem(productId) {
+      if (wishlist.includes(productId)) {
+        wishlist = wishlist.filter(id => id !== productId);
+        showToast('پراڈکٹ پسندیدہ فہرست سے ہٹا دی گئی', 'error');
+      } else {
+        wishlist.push(productId);
+        showToast('پراڈکٹ پسندیدہ فہرست (Wishlist) میں محفوظ کر لی گئی!');
+      }
+      localStorage.setItem('alrehman_wishlist', JSON.stringify(wishlist));
+      updateWishlistUI();
+      renderProducts();
+    }
+
+    function updateWishlistUI() {
+      const badge = document.getElementById('wishlistBadge');
+      badge.innerText = wishlist.length;
+
+      const container = document.getElementById('wishlistContent');
+      if (wishlist.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-8">
+            <i class="fa-regular fa-heart text-3xl text-slate-300 mb-2"></i>
+            <p class="text-xs font-bold text-slate-600">پسندیدہ فہرست خالی ہے!</p>
+          </div>
+        `;
+        return;
+      }
+
+      const wishProducts = products.filter(p => wishlist.includes(p.id));
+      container.innerHTML = wishProducts.map(p => `
+        <div class="flex items-center justify-between p-3 bg-slate-50 rounded-2xl border border-slate-200">
+          <div class="flex items-center gap-3">
+            <img src="${p.image}" alt="${p.name}" class="w-14 h-14 rounded-xl object-cover shrink-0">
+            <div>
+              <h4 class="text-xs font-bold text-slate-900 line-clamp-1">${p.name}</h4>
+              <span class="text-xs font-black text-brand-700">${p.price.toLocaleString()} روپے</span>
+            </div>
+          </div>
+          <div class="flex items-center gap-2">
+            <button onclick="addToCart(${p.id}); closeModal('wishlistModal'); toggleCartDrawer(true);" class="px-3 py-1.5 bg-brand-700 text-white rounded-xl text-xs font-bold">
+              کارٹ میں لیں
+            </button>
+            <button onclick="toggleWishlistItem(${p.id})" class="text-rose-500 hover:text-rose-700 text-xs p-1">
+              <i class="fa-solid fa-trash-can"></i>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function openWishlistModal() {
+      updateWishlistUI();
+      openModal('wishlistModal');
+    }
+
+    // --- Direct Buy / Single Item Checkout ---
+    function buyNowSingle(productId) {
+      const prod = products.find(p => p.id === productId);
+      if (!prod) return;
+
+      directBuyItem = {
+        id: prod.id,
+        name: prod.name,
+        price: prod.price,
+        qty: 1
+      };
+
+      openCheckoutModal('single');
+    }
+
+    // --- Checkout Modal Handling ---
+    function openCheckoutModal(mode = 'cart') {
+      const summaryList = document.getElementById('checkoutItemsList');
+      const totalBadge = document.getElementById('checkoutTotalBadge');
+      
+      toggleCartDrawer(false);
+
+      if (mode === 'single' && directBuyItem) {
+        summaryList.innerHTML = `
+          <div class="flex justify-between py-1">
+            <span>• ${directBuyItem.name} (1 عدد)</span>
+            <span class="font-bold">${directBuyItem.price.toLocaleString()} روپے</span>
+          </div>
+        `;
+        totalBadge.innerText = `${directBuyItem.price.toLocaleString()} روپے`;
+      } else {
+        if (cart.length === 0) {
+          showToast('پہلے کارٹ میں کوئی سامان شامل کریں!', 'error');
+          return;
+        }
+        const subtotal = cart.reduce((s, i) => s + (i.price * i.qty), 0);
+        summaryList.innerHTML = cart.map(i => `
+          <div class="flex justify-between py-1">
+            <span>• ${i.name} (${i.qty} عدد)</span>
+            <span class="font-bold">${(i.price * i.qty).toLocaleString()} روپے</span>
+          </div>
+        `).join('');
+        totalBadge.innerText = `${subtotal.toLocaleString()} روپے`;
+      }
+
+      // Auto populate user info if logged in
+      if (currentUser) {
+        document.getElementById('custName').value = currentUser.name || '';
+        document.getElementById('custPhone').value = currentUser.phone || '';
+        document.getElementById('custCity').value = currentUser.city || 'بہاولپور';
+      }
+
+      openModal('checkoutModal');
+    }
+
+    // --- Place Order & WhatsApp Integration ---
+    function handlePlaceOrder(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('custName').value.trim();
+      const phone = document.getElementById('custPhone').value.trim();
+      const city = document.getElementById('custCity').value.trim();
+      const area = document.getElementById('custArea').value.trim();
+      const address = document.getElementById('custAddress').value.trim();
+      const paymentMethod = document.querySelector('input[name="payMethod"]:checked').value;
+
+      let itemsToOrder = [];
+      let totalAmount = 0;
+
+      if (directBuyItem) {
+        itemsToOrder = [directBuyItem];
+        totalAmount = directBuyItem.price;
+      } else {
+        itemsToOrder = [...cart];
+        totalAmount = cart.reduce((s, i) => s + (i.price * i.qty), 0);
+      }
+
+      const orderNumber = 'AR-' + Math.floor(100000 + Math.random() * 900000);
+
+      // Build WhatsApp message
+      let msg = `*🛍️ نیا آن لائن آرڈر - الرحمٰن کلاتھ اینڈ جنرل اسٹور بہاولپور*\n`;
+      msg += `*آرڈر نمبر:* #${orderNumber}\n`;
+      msg += `----------------------------\n`;
+      msg += `*👤 کسٹمر نام:* ${name}\n`;
+      msg += `*📞 فون نمبر:* ${phone}\n`;
+      msg += `*🏙️ شہر:* ${city}\n`;
+      msg += `*📍 کالونی / علاقہ:* ${area || 'نیو اسلامی کالونی / بہاولپور'}\n`;
+      msg += `*🏠 مکمل پتہ:* ${address}\n`;
+      msg += `*💳 ادائیگی:* ${paymentMethod}\n`;
+      msg += `----------------------------\n`;
+      msg += `*📦 مطلوبہ سامان کی تفصیل:*\n`;
+
+      itemsToOrder.forEach((item, index) => {
+        msg += `${index + 1}. ${item.name} | مقدار: ${item.qty} | رقم: ${(item.price * item.qty).toLocaleString()} روپے\n`;
+      });
+
+      msg += `----------------------------\n`;
+      msg += `*💰 کل رقم:* ${totalAmount.toLocaleString()} روپے\n`;
+      msg += `*🚚 ہوم ڈلیوری:* بہاولپور میں فری ڈلیوری\n\n`;
+      msg += `براہِ کرم میرا آرڈر جلد از جلد روانہ فرمائیں، شکریہ!`;
+
+      closeModal('checkoutModal');
+
+      // Clear direct item or cart
+      if (!directBuyItem) {
+        cart = [];
+        saveCart();
+        updateCartUI();
+      }
+      directBuyItem = null;
+
+      Swal.fire({
+        title: '🎉 مبارک ہو! آپ کا آرڈر موصول ہو گیا ہے',
+        html: `<p class="text-sm font-nastaliq">آپ کا آرڈر نمبر <b>#${orderNumber}</b> ہے۔ ہم فوری طور پر واٹس ایپ پر تفصیلات بھیج رہے ہیں۔</p>`,
+        icon: 'success',
+        confirmButtonText: 'واٹس ایپ پر آرڈر تصدیق کریں',
+        confirmButtonColor: '#059669',
+        showCancelButton: true,
+        cancelButtonText: 'ٹھیک ہے، شکریہ',
+        cancelButtonColor: '#64748b'
+      }).then((result) => {
+        const waUrl = `https://wa.me/923097701400?text=${encodeURIComponent(msg)}`;
+        window.open(waUrl, '_blank');
+      });
+    }
+
+    // --- Direct Cart to WhatsApp Order Button ---
+    function sendCartToWhatsApp() {
+      if (cart.length === 0) {
+        showToast('پہلے کارٹ میں سامان شامل کریں!', 'error');
+        return;
+      }
+      openCheckoutModal('cart');
+    }
+
+    // --- Quick Store Inquiry WhatsApp Form ---
+    function sendQuickStoreInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('quickInquiryName').value.trim();
+      const msg = document.getElementById('quickInquiryMsg').value.trim();
+
+      const text = `*السلام علیکم الرحمٰن اسٹور بہاولپور!*\nمیرا نام: ${name}\nمیرا سوال / مطلوبہ اشیاء: ${msg}\n(بہاولپور، نیو اسلامی کالونی اسٹور رابطہ)`;
+      const waUrl = `https://wa.me/923097701400?text=${encodeURIComponent(text)}`;
+      window.open(waUrl, '_blank');
+    }
+
+    // --- Quick View Modal ---
+    function openQuickView(productId) {
+      const p = products.find(i => i.id === productId);
+      if (!p) return;
+
+      const modalContent = document.getElementById('quickViewContent');
+      modalContent.innerHTML = `
+        <div class="relative grid grid-cols-1 md:grid-cols-2">
+          
+          <button onclick="closeModal('quickViewModal')" class="absolute top-3 left-3 z-20 w-8 h-8 rounded-full bg-slate-900/80 text-white flex items-center justify-center hover:bg-slate-950">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+
+          <div class="h-64 sm:h-full bg-slate-100 overflow-hidden relative">
+            <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover">
+            <span class="absolute top-3 right-3 bg-amber-500 text-slate-950 text-xs font-bold px-2.5 py-0.5 rounded-full">
+              ${p.badge || 'الرحمٰن اسٹور'}
+            </span>
+          </div>
+
+          <div class="p-6 flex flex-col justify-between space-y-4 text-right">
+            <div>
+              <span class="text-xs font-bold text-brand-700 bg-brand-50 px-2.5 py-1 rounded-md border border-brand-200">
+                ${p.categoryUrdu || 'کیٹیگری'}
+              </span>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-2 font-title leading-snug">
+                ${p.name}
+              </h3>
+              <div class="flex items-center gap-2 text-amber-500 mt-2">
+                <i class="fa-solid fa-star text-sm"></i>
+                <span class="text-xs font-bold text-slate-700">${p.rating} ریٹنگ</span>
+                <span class="text-xs text-slate-400">(${p.ratingCount} مطمئن گاہک)</span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 mt-3 leading-relaxed">
+                ${p.desc}
+              </p>
+            </div>
+
+            <div class="space-y-3 pt-3 border-t border-slate-100">
+              <div class="flex items-baseline gap-3">
+                <span class="text-2xl font-black text-brand-900">${p.price.toLocaleString()} روپے</span>
+                ${p.originalPrice ? `<span class="text-sm text-slate-400 line-through">${p.originalPrice.toLocaleString()} روپے</span>` : ''}
+                <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2 py-0.5 rounded">اسٹاک موجود</span>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2">
+                <button onclick="addToCart(${p.id}); closeModal('quickViewModal');" class="py-2.5 rounded-xl bg-brand-700 hover:bg-brand-800 text-white font-bold text-xs shadow transition">
+                  <i class="fa-solid fa-cart-plus ml-1"></i> کارٹ میں ڈالیں
+                </button>
+                <button onclick="closeModal('quickViewModal'); buyNowSingle(${p.id});" class="py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow transition">
+                  <i class="fa-solid fa-bolt ml-1"></i> ابھی خریدیں
+                </button>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      `;
+
+      openModal('quickViewModal');
+    }
+
+    // --- Authentication & Account Logic ---
+    function openAuthModal() {
+      updateAuthUI();
+      openModal('authModal');
+    }
+
+    function switchAuthTab(tab) {
+      const loginBtn = document.getElementById('tabLoginBtn');
+      const regBtn = document.getElementById('tabRegisterBtn');
+      const loginForm = document.getElementById('loginForm');
+      const regForm = document.getElementById('registerForm');
+
+      if (tab === 'login') {
+        loginBtn.classList.add('border-brand-700', 'text-brand-800', 'bg-white');
+        loginBtn.classList.remove('border-transparent', 'text-slate-500');
+        regBtn.classList.remove('border-brand-700', 'text-brand-800', 'bg-white');
+        regBtn.classList.add('border-transparent', 'text-slate-500');
+        loginForm.classList.remove('hidden');
+        regForm.classList.add('hidden');
+      } else {
+        regBtn.classList.add('border-brand-700', 'text-brand-800', 'bg-white');
+        regBtn.classList.remove('border-transparent', 'text-slate-500');
+        loginBtn.classList.remove('border-brand-700', 'text-brand-800', 'bg-white');
+        loginBtn.classList.add('border-transparent', 'text-slate-500');
+        regForm.classList.remove('hidden');
+        loginForm.classList.add('hidden');
+      }
+    }
+
+    function handleLoginSubmit(e) {
+      e.preventDefault();
+      const identifier = document.getElementById('loginIdentifier').value.trim();
+      const pass = document.getElementById('loginPassword').value.trim();
+
+      // Check registered user or mockup login
+      let storedUsers = JSON.parse(localStorage.getItem('alrehman_registered_users')) || [];
+      let found = storedUsers.find(u => (u.phone === identifier || u.email === identifier) && u.password === pass);
+
+      if (found) {
+        currentUser = found;
+      } else {
+        // Allow demo instant login
+        currentUser = {
+          name: identifier.split('@')[0] || 'معزز کسٹمر',
+          phone: identifier,
+          city: 'بہاولپور'
+        };
+      }
+
+      localStorage.setItem('alrehman_user', JSON.stringify(currentUser));
+      updateAuthUI();
+      closeModal('authModal');
+      showToast(`خوش آمدید ${currentUser.name}! آپ لاگ ان ہو چکے ہیں۔`);
+    }
+
+    function handleRegisterSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById('regName').value.trim();
+      const phone = document.getElementById('regPhone').value.trim();
+      const city = document.getElementById('regCity').value.trim();
+      const password = document.getElementById('regPassword').value.trim();
+
+      const newUser = { name, phone, city, password };
+      
+      let storedUsers = JSON.parse(localStorage.getItem('alrehman_registered_users')) || [];
+      storedUsers.push(newUser);
+      localStorage.setItem('alrehman_registered_users', JSON.stringify(storedUsers));
+
+      currentUser = newUser;
+      localStorage.setItem('alrehman_user', JSON.stringify(currentUser));
+
+      updateAuthUI();
+      closeModal('authModal');
+      showToast('🎉 آپ کا اکاؤنٹ کامیابی سے بن گیا اور آپ لاگ ان ہو چکے ہیں!');
+    }
+
+    function handleUserLogout() {
+      currentUser = null;
+      localStorage.removeItem('alrehman_user');
+      updateAuthUI();
+      closeModal('authModal');
+      showToast('آپ کامیابی سے لاگ آؤٹ ہو گئے۔');
+    }
+
+    function updateAuthUI() {
+      const userBtnText = document.getElementById('userBtnText');
+      const authLoggedInView = document.getElementById('authLoggedInView');
+      const loginForm = document.getElementById('loginForm');
+      const regForm = document.getElementById('registerForm');
+      const tabLoginBtn = document.getElementById('tabLoginBtn');
+      const tabRegisterBtn = document.getElementById('tabRegisterBtn');
+
+      if (currentUser) {
+        userBtnText.innerText = currentUser.name.length > 8 ? currentUser.name.substring(0, 8) + '...' : currentUser.name;
+        authLoggedInView.classList.remove('hidden');
+        loginForm.classList.add('hidden');
+        regForm.classList.add('hidden');
+        tabLoginBtn.parentElement.classList.add('hidden');
+        document.getElementById('loggedInUserName').innerText = `خوش آمدید، ${currentUser.name}!`;
+        document.getElementById('loggedInUserPhone').innerText = currentUser.phone || 'بہاولپور ممبر';
+      } else {
+        userBtnText.innerText = 'لاگ ان / اکاؤنٹ';
+        authLoggedInView.classList.add('hidden');
+        tabLoginBtn.parentElement.classList.remove('hidden');
+        switchAuthTab('login');
+      }
+    }
+
+    // --- Admin: Add New Product Handler ---
+    function openAddProductModal() {
+      openModal('addProductModal');
+    }
+
+    function handleAddNewProduct(e) {
+      e.preventDefault();
+      
+      const name = document.getElementById('newProdName').value.trim();
+      const category = document.getElementById('newProdCategory').value;
+      const badge = document.getElementById('newProdBadge').value;
+      const price = parseFloat(document.getElementById('newProdPrice').value);
+      const originalPrice = parseFloat(document.getElementById('newProdOriginalPrice').value) || null;
+      let image = document.getElementById('newProdImage').value.trim();
+      const desc = document.getElementById('newProdDesc').value.trim();
+
+      const catNamesUrdu = {
+        ladies: "خواتین کے کپڑے",
+        gents: "مردانہ ورائٹی",
+        kids: "بچوں کے کپڑے",
+        jewelry: "کسٹم جیولری",
+        bags: "بیگز اور پرس",
+        beauty: "بیوٹی و میک اپ",
+        general: "جنرل اسٹور اشیاء",
+        gifts: "گفٹس و کھلونے"
+      };
+
+      if (!image) {
+        const fallbacks = {
+          ladies: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=600&q=80",
+          gents: "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?auto=format&fit=crop&w=600&q=80",
+          kids: "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=600&q=80",
+          jewelry: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=600&q=80",
+          bags: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80",
+          beauty: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80",
+          general: "https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=600&q=80",
+          gifts: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=600&q=80"
+        };
+        image = fallbacks[category] || fallbacks.general;
+      }
+
+      const newProductObj = {
+        id: Date.now(),
+        name,
+        category,
+        categoryUrdu: catNamesUrdu[category] || "جنرل",
+        price,
+        originalPrice,
+        discount: originalPrice ? `${Math.round(((originalPrice - price) / originalPrice) * 100)}% رعایت` : 'خاص بچت',
+        badge,
+        rating: 5,
+        ratingCount: 1,
+        image,
+        desc: desc || "الرحمٰن کلاتھ اینڈ جنرل اسٹور کی نئی پراڈکٹ۔"
+      };
+
+      products.unshift(newProductObj);
+      localStorage.setItem('alrehman_products', JSON.stringify(products));
+
+      closeModal('addProductModal');
+      renderProducts();
+      showToast('✨ نئی پراڈکٹ کامیابی کے ساتھ اسٹور میں شامل کر دی گئی!');
+      e.target.reset();
+    }
+
+    // --- General Modal Helpers ---
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.remove('hidden');
+        el.classList.add('flex');
+      }
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.add('hidden');
+        el.classList.remove('flex');
+      }
+    }
+
+    function openStoreInfoModal() {
+      openModal('storeInfoModal');
+    }
+
+    // Close modals on clicking backdrop
+    window.addEventListener('click', (e) => {
+      ['checkoutModal', 'authModal', 'addProductModal', 'wishlistModal', 'storeInfoModal', 'quickViewModal'].forEach(id => {
+        const modal = document.getElementById(id);
+        if (e.target === modal) {
+          closeModal(id);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
